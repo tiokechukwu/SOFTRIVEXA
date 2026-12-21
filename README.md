@@ -1,2 +1,2 @@
-# PAYCHATIK
-App (Android &amp; iOS) and Website. 
+# SOFTRIVEXA
+Software Marketplace Website. Admin Dashboard and user dashboard
